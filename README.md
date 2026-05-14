@@ -113,7 +113,7 @@ This project can be deployed using GitHub Pages.
 
 Helpful Guide:
 
-[https://github.com/gitname/react-gh-pages](https://github.com/ashishsooddev/components)
+[https://github.com/ashishsooddev/components](https://github.com/ashishsooddev/components)
 
 ---
 
